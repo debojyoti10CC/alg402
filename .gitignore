@@ -6,3 +6,5 @@ reports/
 .claude/settings.local.json
 .DS_Store
 Thumbs.db
+.env.local
+.vscode/
