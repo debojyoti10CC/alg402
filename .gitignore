@@ -8,3 +8,4 @@ reports/
 Thumbs.db
 .env.local
 .vscode/
+.idea/
